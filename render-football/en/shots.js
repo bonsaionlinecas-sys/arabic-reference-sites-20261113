@@ -7,7 +7,7 @@
     const [attempts,target,goals] = fields.map(field => field.valueAsNumber);
     const valid = fields.every(field => Number.isSafeInteger(field.valueAsNumber) && field.valueAsNumber >= 0);
     if (!valid || target > attempts || goals > target) {
-      outputs.forEach(output => {output.textContent = 'вЂ”';});
+      outputs.forEach(output => {output.textContent = '\u2014';});
       message.textContent = !valid ? 'Enter a whole number of zero or more for each count.' : 'Check the counts. On-target attempts cannot exceed all attempts, and goals from shots cannot exceed on-target attempts.';
       return;
     }
