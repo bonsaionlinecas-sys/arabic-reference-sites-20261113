@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": true,
+  "cleanUrls": false,
   "headers": [
     {
       "source": "/(.*)",
@@ -14,6 +14,25 @@
           "value": "strict-origin-when-cross-origin"
         }
       ]
+    }
+  ],
+  "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/googleac5d299996c9c175/",
+      "destination": "/googleac5d299996c9c175.html"
+    },
+    {
+      "source": "/googlea26e808d82b5f9a2/",
+      "destination": "/googlea26e808d82b5f9a2.html"
+    },
+    {
+      "source": "/404/",
+      "destination": "/404.html"
+    },
+    {
+      "source": "/index/",
+      "destination": "/index.html"
     }
   ]
 }
